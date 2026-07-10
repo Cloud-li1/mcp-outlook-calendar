@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy the block below into your AI tool's MCP config (OpenCode, Claude Code, Cursor, etc.). Replace 'cwd' with the actual path where you cloned this repo.",
+  "mcpServers": {
+    "outlook-calendar": {
+      "command": "python3",
+      "args": ["src/server.py"],
+      "cwd": "/path/to/mcp-outlook-calendar"
+    }
+  }
+}
