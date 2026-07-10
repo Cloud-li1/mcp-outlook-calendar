@@ -1,6 +1,21 @@
 # mcp-outlook-calendar
 
-MCP Server for Microsoft Outlook Calendar via Microsoft Graph API.
+MCP Server for Microsoft Outlook Calendar and To Do via Microsoft Graph API.
+
+## 0. 自用迁移笔记
+
+```bash
+git clone https://github.com/Cloud-li1/mcp-outlook-calendar.git
+cd mcp-outlook-calendar
+cp .env.example .env
+# 编辑 .env，填入 OUTLOOK_CLIENT_ID（Azure 应用注册里拿）
+pip install -e .
+python3 src/server.py  # 首次运行完成 device code 认证，之后 token 自动缓存
+```
+
+> Azure 应用注册 → 身份验证 → 允许公共客户端流 → 是
+> API 权限：Calendars.ReadWrite + Tasks.ReadWrite（委托）
+> 如换机器，`~/.cache/mcp-outlook-calendar/token_cache.bin` 需重新认证
 
 ## Prerequisites
 
